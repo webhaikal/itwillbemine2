@@ -1,0 +1,4 @@
+repository "ItWillBeMine@TeamC_SGJ2018@cloud"
+  path "/"
+    br "/main"
+    co "/main"

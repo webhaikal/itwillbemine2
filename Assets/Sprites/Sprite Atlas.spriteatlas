@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sprite Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 0
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 71be17a8981f545f7ac837bc7bcf795b, type: 3}
+    - {fileID: 2800000, guid: 2a8cd2f7214a544aa8852d71eb699fa9, type: 3}
+    - {fileID: 2800000, guid: f6064f393ac9f474ab2f1dac3bca3290, type: 3}
+    - {fileID: 2800000, guid: ee4f87a30f80949568a033d23b002f08, type: 3}
+    - {fileID: 2800000, guid: 1d803ad909ed94ff1b032cdcb5099042, type: 3}
+    - {fileID: 2800000, guid: 723d01deafd494cae929af42f84e6b05, type: 3}
+    - {fileID: 2800000, guid: d71246814b1374aa8bc8fcae47eaf80b, type: 3}
+    - {fileID: 2800000, guid: 0aef8c31ccdb54458b2b49ce23381dae, type: 3}
+    - {fileID: 2800000, guid: e9a41e6d38db847eb84a5b2e58367265, type: 3}
+    - {fileID: 2800000, guid: d525ea4de8b904eec95f71f74de6955b, type: 3}
+    - {fileID: 2800000, guid: 4d2abf33c506649c5b6d4d1aa60ef8a6, type: 3}
+    - {fileID: 2800000, guid: 1802e2643b37747d59a31898a536d069, type: 3}
+    - {fileID: 2800000, guid: 252e7de71c4564727a55097e1eecc50c, type: 3}
+    - {fileID: 2800000, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+    - {fileID: 2800000, guid: 60b7857c5da2646b286aa35952b9537e, type: 3}
+    - {fileID: 2800000, guid: fe3dc3f0fd8574d5daae7c96e777bdc1, type: 3}
+    - {fileID: 2800000, guid: ce39af094ea5a4954a1a3ed9799967d0, type: 3}
+    - {fileID: 2800000, guid: 50693bfb1637d4f198a585a7b0c4f965, type: 3}
+    - {fileID: 2800000, guid: 6850eb795c4314f8ca140ad4ceb1f607, type: 3}
+    - {fileID: 2800000, guid: 5c4af3d95d9884d81adf8c91f9efc3cb, type: 3}
+    - {fileID: 2800000, guid: 861fdca4b21ee4650852044bef492791, type: 3}
+    - {fileID: 2800000, guid: ff6c4bc5aa7984a16ac4c07b3f70d714, type: 3}
+    - {fileID: 2800000, guid: 18ffddf5c83c54223b7b45e25c6b8578, type: 3}
+    - {fileID: 2800000, guid: ddeedcb92c6c8473dad1ba0d4faffca3, type: 3}
+    - {fileID: 2800000, guid: 7d394780b6a984bdd8520836c814092d, type: 3}
+    - {fileID: 2800000, guid: ebec0e8ac37c44f21b92a43a35106ed1, type: 3}
+    - {fileID: 2800000, guid: 0140ad25eb5985044877c24ad5347630, type: 3}
+    - {fileID: 2800000, guid: 29c25b8dd78364506866915fdb3ffe6f, type: 3}
+    - {fileID: 2800000, guid: eb35b939fc7704710aea1ec4e6e44224, type: 3}
+    - {fileID: 2800000, guid: 11268b304b70245388d5378b02901a2f, type: 3}
+    - {fileID: 2800000, guid: 5d81eb865e78c43be97521a62dfe2d61, type: 3}
+    - {fileID: 2800000, guid: b2f7841a45c0e49eba04503027863809, type: 3}
+    - {fileID: 2800000, guid: 37d81762920b44e809c4e33a1b631d15, type: 3}
+    - {fileID: 2800000, guid: b55f55ba1be06c145863547655211608, type: 3}
+    - {fileID: 2800000, guid: 0ceb3bd5b696c4d2e9af921046633bac, type: 3}
+    - {fileID: 2800000, guid: 5ef97917209e55e468e4488042f6795c, type: 3}
+    - {fileID: 2800000, guid: 2b66f8ed2f6d87846ac4bf8d9f172435, type: 3}
+    - {fileID: 2800000, guid: d2512249071084ac1b50ff9dc2dd1cd1, type: 3}
+    - {fileID: 2800000, guid: c5eec5f5bd0a6419bb7f2f7501590e27, type: 3}
+    - {fileID: 2800000, guid: 6be8a925ca68c42ef92eca6a83e97e4d, type: 3}
+    - {fileID: 2800000, guid: f679b94173ca14d37bfe8b8382fc0ac9, type: 3}
+    totalSpriteSurfaceArea: 5829614
+    bindAsDefault: 1
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 11268b304b70245388d5378b02901a2f, type: 3}
+  - {fileID: 21300000, guid: 7d394780b6a984bdd8520836c814092d, type: 3}
+  - {fileID: 21300000, guid: fe3dc3f0fd8574d5daae7c96e777bdc1, type: 3}
+  - {fileID: 21300000, guid: 0aef8c31ccdb54458b2b49ce23381dae, type: 3}
+  - {fileID: 21300000, guid: f679b94173ca14d37bfe8b8382fc0ac9, type: 3}
+  - {fileID: 21300000, guid: d71246814b1374aa8bc8fcae47eaf80b, type: 3}
+  - {fileID: 21300000, guid: 37d81762920b44e809c4e33a1b631d15, type: 3}
+  - {fileID: 21300000, guid: 4d2abf33c506649c5b6d4d1aa60ef8a6, type: 3}
+  - {fileID: 21300000, guid: ee4f87a30f80949568a033d23b002f08, type: 3}
+  - {fileID: 21300000, guid: 1802e2643b37747d59a31898a536d069, type: 3}
+  - {fileID: 21300000, guid: 861fdca4b21ee4650852044bef492791, type: 3}
+  - {fileID: 21300000, guid: 6be8a925ca68c42ef92eca6a83e97e4d, type: 3}
+  - {fileID: 21300000, guid: 0140ad25eb5985044877c24ad5347630, type: 3}
+  - {fileID: 21300000, guid: ff6c4bc5aa7984a16ac4c07b3f70d714, type: 3}
+  - {fileID: 21300000, guid: 0ceb3bd5b696c4d2e9af921046633bac, type: 3}
+  - {fileID: 21300000, guid: c5eec5f5bd0a6419bb7f2f7501590e27, type: 3}
+  - {fileID: 21300000, guid: 18ffddf5c83c54223b7b45e25c6b8578, type: 3}
+  - {fileID: 21300000, guid: 5d81eb865e78c43be97521a62dfe2d61, type: 3}
+  - {fileID: 21300000, guid: 5ef97917209e55e468e4488042f6795c, type: 3}
+  - {fileID: 21300000, guid: 252e7de71c4564727a55097e1eecc50c, type: 3}
+  - {fileID: 21300000, guid: 2a8cd2f7214a544aa8852d71eb699fa9, type: 3}
+  - {fileID: 21300000, guid: 71be17a8981f545f7ac837bc7bcf795b, type: 3}
+  - {fileID: 21300000, guid: ce39af094ea5a4954a1a3ed9799967d0, type: 3}
+  - {fileID: 21300000, guid: eb35b939fc7704710aea1ec4e6e44224, type: 3}
+  - {fileID: 21300000, guid: f6064f393ac9f474ab2f1dac3bca3290, type: 3}
+  - {fileID: 21300000, guid: d2512249071084ac1b50ff9dc2dd1cd1, type: 3}
+  - {fileID: 21300000, guid: 6850eb795c4314f8ca140ad4ceb1f607, type: 3}
+  - {fileID: 21300000, guid: ddeedcb92c6c8473dad1ba0d4faffca3, type: 3}
+  - {fileID: 21300000, guid: 5c4af3d95d9884d81adf8c91f9efc3cb, type: 3}
+  - {fileID: 21300000, guid: 1d803ad909ed94ff1b032cdcb5099042, type: 3}
+  - {fileID: 21300000, guid: b2f7841a45c0e49eba04503027863809, type: 3}
+  - {fileID: 21300000, guid: ebec0e8ac37c44f21b92a43a35106ed1, type: 3}
+  - {fileID: 21300000, guid: b55f55ba1be06c145863547655211608, type: 3}
+  - {fileID: 21300000, guid: 50693bfb1637d4f198a585a7b0c4f965, type: 3}
+  - {fileID: 21300018, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300016, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300002, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300000, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300006, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300004, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300010, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300008, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300014, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300012, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300020, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300022, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300024, guid: 5b1c0a6cf9ae64305b5558805a4f6b26, type: 3}
+  - {fileID: 21300000, guid: 60b7857c5da2646b286aa35952b9537e, type: 3}
+  - {fileID: 21300000, guid: d525ea4de8b904eec95f71f74de6955b, type: 3}
+  - {fileID: 21300000, guid: e9a41e6d38db847eb84a5b2e58367265, type: 3}
+  - {fileID: 21300000, guid: 29c25b8dd78364506866915fdb3ffe6f, type: 3}
+  - {fileID: 21300000, guid: 2b66f8ed2f6d87846ac4bf8d9f172435, type: 3}
+  - {fileID: 21300000, guid: 723d01deafd494cae929af42f84e6b05, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - diamond_shining_2
+  - thief_run_1
+  - Diamond
+  - guard_run_2
+  - Plus
+  - guard_run_1
+  - diamond_shining_5
+  - character main menu
+  - thief_run_2 copy
+  - exit
+  - hold_diamond_run_1
+  - Pencil
+  - AWSD_button
+  - hold_diamond_run_2
+  - main menu
+  - Cross
+  - thief_dead
+  - diamond_shining_3
+  - question_mark
+  - floor
+  - thief_idle copy
+  - thief_dead copy
+  - Equilateral Triangle
+  - diamond_shining_1
+  - thief_run_1 copy
+  - Triangle
+  - Square
+  - thief_idle
+  - hold_diamond_idle
+  - bullet
+  - diamond_shining_4
+  - thief_run_2
+  - exclamation_mark
+  - Plus
+  - Tilesheet_9
+  - Tilesheet_8
+  - Tilesheet_1
+  - Tilesheet_0
+  - Tilesheet_3
+  - Tilesheet_2
+  - Tilesheet_5
+  - Tilesheet_4
+  - Tilesheet_7
+  - Tilesheet_6
+  - Tilesheet_10
+  - Tilesheet_11
+  - Tilesheet_12
+  - Circle
+  - background
+  - guard_shoot
+  - diamond_idle
+  - title
+  - guard_idle
+  m_Tag: Sprite Atlas
+  m_IsVariant: 0

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -107981364, guid: 741884b37a0234d86bb740e55081cd5f, type: 3}
+  m_Name: UDP Settings
+  m_EditorClassIdentifier: 
+  UnityProjectID: aa43342e-4d87-4fd3-afcb-be62c837dfbb
+  UnityClientID: jHwlo8grjs-edggEGJUPsA
+  UnityClientKey: NF-ODqSTnXl-ZdWkbr1S-ewtCKrUEa_CyKCcwBTXMY0
+  UnityClientRSAPublicKey: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiD0YED/G9/kDB1aQ551f7ezPdy3pIJtpWEjyFvTQwAQqd18MyLnFl1qzqKwaFM3+HtIoCg4PguWu9L4p0yzYBT3PmRa96wMmT67c4Favm9ITz++3FM8Mi/FK0svgvYOeR10OZL2v9kC6UDRTssFqqUhgSF2qz+x/OxK1eNoCNsiLOjY4yJ/NDFKHFRuTqg945FjbJL/LnxSiYEJGjj0R7I2vABvjnkZCKEK7H4V4fp8vHwLYH2biG9DPKCvI0TWdvxsl/p4EwhyxOzxWnbo6bxhiud2O/j+NsPPRL1dj8IhAHzlDpctiVv8lCHMnw+rqr9kOoCRmKse0NIlWrg4EyQIDAQAB
+  AppName: aa43342e-4d87-4fd3-afcb-be62c837dfbb
+  AppSlug: 9cab00d0-318e-4959-9fb0-5def4ea9ccb7
+  AppItemId: 274878841097
+  Permission: owner
